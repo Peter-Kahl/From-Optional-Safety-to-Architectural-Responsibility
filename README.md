@@ -1,7 +1,5 @@
 # From Optional Safety to Architectural Responsibility: AI Governance after Models
 
----
-
 by Peter Kahl, 2026-01-30
 
 [![Generic badge](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.18431309-blue.svg)](https://doi.org/10.5281/zenodo.18431309) [![Generic badge](https://img.shields.io/badge/ORCID-0009--0003--1616--4843-green.svg)](https://orcid.org/0009-0003-1616-4843)
